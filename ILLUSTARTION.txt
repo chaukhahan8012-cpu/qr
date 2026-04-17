@@ -3,5 +3,5 @@ pandas
 pydeck
 numpy
 graphviz
-qrcode
 Pillow
+qrcode
